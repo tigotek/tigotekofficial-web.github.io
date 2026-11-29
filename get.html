@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Noor</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:500 16px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;color:#16181c;background:#fff}a{color:inherit}</style>
+<script>
+  // The QR code and the store buttons open this page, so a store link can change without reprinting anything.
+  // APP_STORE: the App Store page of the iPhone app (https://apps.apple.com/app/id...) once it is published.
+  var PLAY = 'https://play.google.com/store/apps/details?id=net.tigotek.noor';
+  var APP_STORE = '';
+  var to = new URLSearchParams(location.search).get('to');
+  var ua = navigator.userAgent || '';
+  var apple = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var wantsIos = to === 'ios' || (!to && apple);
+  location.replace(wantsIos ? (APP_STORE || '/#download') : PLAY);
+</script>
+</head>
+<body><p><a href="https://play.google.com/store/apps/details?id=net.tigotek.noor">Noor on Google Play</a></p></body>
+</html>
