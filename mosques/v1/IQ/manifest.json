@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "IQ",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "imam-ali-mosque",
+   "file": "1.webp",
+   "name": {
+    "en": "Imam Ali Mosque",
+    "bn": "ইমাম আলী মসজিদ"
+   },
+   "place": {
+    "en": "Najaf",
+    "bn": "নাজাফ"
+   },
+   "credit": {
+    "author": "Goudarz.memar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shrine_of_Imam_Ali_Najaf_August_2023.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "imam-husayn-shrine",
+   "file": "2.webp",
+   "name": {
+    "en": "Imam Husayn Shrine",
+    "bn": "ইমাম হুসাইনের মাজার"
+   },
+   "place": {
+    "en": "Karbala",
+    "bn": "কারবালা"
+   },
+   "credit": {
+    "author": "Samerhusseini87",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%AD%D8%B1%D9%85_%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "al-kadhimiya-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Al-Kadhimiya Mosque",
+    "bn": "আল-কাজিমিয়া মসজিদ"
+   },
+   "place": {
+    "en": "Baghdad",
+    "bn": "বাগদাদ"
+   },
+   "credit": {
+    "author": "Taisir Mahdi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B9%D8%AA%D8%A8%D8%A9_%D8%A7%D9%84%D9%83%D8%A7%D8%B8%D9%85%D9%8A%D8%A9_(4).jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "abu-hanifa-mosque",
+   "file": "4.webp",
+   "name": {
+    "en": "Abu Hanifa Mosque",
+    "bn": "আবু হানিফা মসজিদ"
+   },
+   "place": {
+    "en": "Baghdad",
+    "bn": "বাগদাদ"
+   },
+   "credit": {
+    "author": "Moshtakmoshtak",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abu_hanifa_1.JPG",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "great-mosque-samarra",
+   "file": "5.webp",
+   "name": {
+    "en": "Great Mosque of Samarra",
+    "bn": "সামারার বড় মসজিদ"
+   },
+   "place": {
+    "en": "Samarra",
+    "bn": "সামারা"
+   },
+   "credit": {
+    "author": "Chris Hoare",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samarra,_Iraq_(25270211056).jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "ID",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "istiqlal-mosque",
+   "file": "1.webp",
+   "name": {
+    "en": "Istiqlal Mosque",
+    "bn": "ইস্তিকলাল মসজিদ"
+   },
+   "place": {
+    "en": "Jakarta",
+    "bn": "জাকার্তা"
+   },
+   "credit": {
+    "author": "Rrinaldy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sholat_in_Istiqlal.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "baiturrahman-mosque",
+   "file": "2.webp",
+   "name": {
+    "en": "Baiturrahman Grand Mosque",
+    "bn": "বাইতুর রহমান গ্র্যান্ড মসজিদ"
+   },
+   "place": {
+    "en": "Banda Aceh",
+    "bn": "বান্দা আচেহ"
+   },
+   "credit": {
+    "author": "Muhammad Iqbal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taraweh_di_Baiturrahman.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "great-mosque-central-java",
+   "file": "3.webp",
+   "name": {
+    "en": "Great Mosque of Central Java",
+    "bn": "মধ্য জাভার গ্র্যান্ড মসজিদ"
+   },
+   "place": {
+    "en": "Semarang",
+    "bn": "সেমারাং"
+   },
+   "credit": {
+    "author": "Zanaven",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Agung_Semarang.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "al-jabbar-mosque",
+   "file": "4.webp",
+   "name": {
+    "en": "Al-Jabbar Grand Mosque",
+    "bn": "আল-জব্বার গ্র্যান্ড মসজিদ"
+   },
+   "place": {
+    "en": "Bandung",
+    "bn": "বান্দুং"
+   },
+   "credit": {
+    "author": "Cep Budhi Darma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Raya_Al_Jabbar_50.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "demak-great-mosque",
+   "file": "5.webp",
+   "name": {
+    "en": "Great Mosque of Demak",
+    "bn": "দেমাকের গ্র্যান্ড মসজিদ"
+   },
+   "place": {
+    "en": "Demak",
+    "bn": "দেমাক"
+   },
+   "credit": {
+    "author": "DARMAS BS 9",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sisi_Utara_Masjid_Agung_Demak_Kab.Demak_Jateng_Indonesia.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

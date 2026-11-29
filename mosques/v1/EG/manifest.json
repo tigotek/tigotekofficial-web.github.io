@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "EG",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "muhammad-ali-mosque",
+   "file": "1.webp",
+   "name": {
+    "en": "Mosque of Muhammad Ali",
+    "bn": "মুহাম্মদ আলী মসজিদ"
+   },
+   "place": {
+    "en": "Cairo",
+    "bn": "কায়রো"
+   },
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_Mosque,_Citadel,_Cairo,_Egypt3.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "sultan-hasan-mosque",
+   "file": "2.webp",
+   "name": {
+    "en": "Mosque-Madrasa of Sultan Hasan",
+    "bn": "সুলতান হাসান মসজিদ-মাদ্রাসা"
+   },
+   "place": {
+    "en": "Cairo",
+    "bn": "কায়রো"
+   },
+   "credit": {
+    "author": "Sohilaali869",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Rifa%27i_and_Sultan_Hassan_Mosques-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A_%D9%88%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%AD%D8%B3%D9%86-EWUG_04.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "ibn-tulun-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Mosque of Ibn Tulun",
+    "bn": "ইবনে তুলুন মসজিদ"
+   },
+   "place": {
+    "en": "Cairo",
+    "bn": "কায়রো"
+   },
+   "credit": {
+    "author": "Berthold Werner",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_5.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "al-rifai-mosque",
+   "file": "4.webp",
+   "name": {
+    "en": "Al-Rifa'i Mosque",
+    "bn": "আর-রিফাঈ মসজিদ"
+   },
+   "place": {
+    "en": "Cairo",
+    "bn": "কায়রো"
+   },
+   "credit": {
+    "author": "ولاء",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Saladin_Square_with_Sultan_Hassan,_Al-Rifa%27i,_and_Qanibay_al-Rammah_mosques3.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "abu-al-abbas-al-mursi",
+   "file": "5.webp",
+   "name": {
+    "en": "Abu al-Abbas al-Mursi Mosque",
+    "bn": "আবুল আব্বাস আল-মুরসি মসজিদ"
+   },
+   "place": {
+    "en": "Alexandria",
+    "bn": "আলেকজান্দ্রিয়া"
+   },
+   "credit": {
+    "author": "Argenberg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2007-05-043.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

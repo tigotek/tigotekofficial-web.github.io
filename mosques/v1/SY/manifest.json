@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "SY",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "umayyad-mosque",
+   "file": "1.webp",
+   "name": {
+    "en": "Umayyad Mosque",
+    "bn": "উমাইয়া মসজিদ"
+   },
+   "place": {
+    "en": "Damascus",
+    "bn": "দামেস্ক"
+   },
+   "credit": {
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_The_Umayyad_Mosque,_The_Courtyard,_Islamic_Art.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "great-mosque-aleppo",
+   "file": "2.webp",
+   "name": {
+    "en": "Great Mosque of Aleppo",
+    "bn": "আলেপ্পোর বড় মসজিদ"
+   },
+   "place": {
+    "en": "Aleppo",
+    "bn": "আলেপ্পো"
+   },
+   "credit": {
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_13_-_Great_Mosque.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "khalid-ibn-al-walid-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Khalid ibn al-Walid Mosque",
+    "bn": "খালিদ ইবনুল ওয়ালিদ মসজিদ"
+   },
+   "place": {
+    "en": "Homs",
+    "bn": "হিমস"
+   },
+   "credit": {
+    "author": "Dosseman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Homs_Khalid_Ibn_al-Walid_Mosque_3056.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "tekkiye-mosque",
+   "file": "4.webp",
+   "name": {
+    "en": "Tekkiye Mosque",
+    "bn": "তাকিয়া সুলাইমানিয়া মসজিদ"
+   },
+   "place": {
+    "en": "Damascus",
+    "bn": "দামেস্ক"
+   },
+   "credit": {
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Takiyya_as-S%C3%BCleimaniyya_04.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "darwish-pasha-mosque",
+   "file": "5.webp",
+   "name": {
+    "en": "Darwish Pasha Mosque",
+    "bn": "দারবিশ পাশা মসজিদ"
+   },
+   "place": {
+    "en": "Damascus",
+    "bn": "দামেস্ক"
+   },
+   "credit": {
+    "author": "Jafar Ibrahim Alkadi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D9%8A%D8%B4%D9%8A%D8%A9_%D9%81%D9%8A_%D8%AF%D9%85%D8%B4%D9%82.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

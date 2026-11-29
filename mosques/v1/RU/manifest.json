@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "country": "RU",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "kul-sharif-mosque",
+   "file": "1.webp",
+   "name": {
+    "en": "Kul Sharif Mosque",
+    "bn": "কুল শরিফ মসজিদ"
+   },
+   "place": {
+    "en": "Kazan",
+    "bn": "কাজান"
+   },
+   "credit": {
+    "author": "Mike1979 Russia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kazan_Kul_Sharif_Mosque_2024-07-13_1322.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "saint-petersburg-mosque",
+   "file": "2.webp",
+   "name": {
+    "en": "Saint Petersburg Mosque",
+    "bn": "সেন্ট পিটার্সবার্গ মসজিদ"
+   },
+   "place": {
+    "en": "Saint Petersburg",
+    "bn": "সেন্ট পিটার্সবার্গ"
+   },
+   "credit": {
+    "author": "Canes",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0._%D0%9C%D0%B0%D0%B9%D0%BE%D0%BB%D0%B8%D0%BA%D0%B0_%D0%BF%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D0%B0.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "marjani-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Marjani Mosque",
+    "bn": "মারজানি মসজিদ"
+   },
+   "place": {
+    "en": "Kazan",
+    "bn": "কাজান"
+   },
+   "credit": {
+    "author": "Vyacheslav Kirillin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marjani_Mosque_(2023-03-20)_04.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

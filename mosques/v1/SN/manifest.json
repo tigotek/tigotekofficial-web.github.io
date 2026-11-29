@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "country": "SN",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "great-mosque-touba",
+   "file": "1.webp",
+   "name": {
+    "en": "Great Mosque of Touba",
+    "bn": "তুবার বড় মসজিদ"
+   },
+   "place": {
+    "en": "Touba",
+    "bn": "তুবা"
+   },
+   "credit": {
+    "author": "zivax",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Touba_(senegal)_2006.JPG",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "grand-mosque-dakar",
+   "file": "2.webp",
+   "name": {
+    "en": "Grand Mosque of Dakar",
+    "bn": "ডাকারের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Dakar",
+    "bn": "ডাকার"
+   },
+   "credit": {
+    "author": "M.GADJ!",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Institut_Islamque_de_la_grande_mosqu%C3%A9e_de_Dakar.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "massalikul-jinaan",
+   "file": "3.webp",
+   "name": {
+    "en": "Massalikul Jinaan Mosque",
+    "bn": "মাসালিকুল জিনান মসজিদ"
+   },
+   "place": {
+    "en": "Dakar",
+    "bn": "ডাকার"
+   },
+   "credit": {
+    "author": "Wuzyprod",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_de_Massalikoul_Djinane_03.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

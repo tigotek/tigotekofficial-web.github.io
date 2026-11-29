@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "CN",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "great-mosque-xian",
+   "file": "1.webp",
+   "name": {
+    "en": "Great Mosque of Xi'an",
+    "bn": "শিয়ানের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Xi'an",
+    "bn": "শিয়ান"
+   },
+   "credit": {
+    "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xian_Great_Mosque_12_(5459243082).jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "niujie-mosque",
+   "file": "2.webp",
+   "name": {
+    "en": "Niujie Mosque",
+    "bn": "নিউজিয়ে মসজিদ"
+   },
+   "place": {
+    "en": "Beijing",
+    "bn": "বেইজিং"
+   },
+   "credit": {
+    "author": "User:Vmenkov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Niujie_Mosque_-_CIMG3716.JPG",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "huaisheng-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Huaisheng Mosque",
+    "bn": "হুয়াইশেং মসজিদ"
+   },
+   "place": {
+    "en": "Guangzhou",
+    "bn": "গুয়াংজু"
+   },
+   "credit": {
+    "author": "https://wellcomeimages.org/indexplus/obf_images/51/17/f71a85e51ab0e0e6597da08c7f4e.jpg…",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Canton,_China;_the_Mahomedan_Mosque._Photograph_by_W.P._Wellcome_V0037374.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "dongguan-mosque",
+   "file": "4.webp",
+   "name": {
+    "en": "Dongguan Mosque",
+    "bn": "দংগুয়ান মসজিদ"
+   },
+   "place": {
+    "en": "Xining",
+    "bn": "সিনিং"
+   },
+   "credit": {
+    "author": "Wikiwakhan",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Dongguan_Mosque,_Xining,_Qinghai_province,_China.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "najiaying-mosque",
+   "file": "5.webp",
+   "name": {
+    "en": "Najiaying Mosque",
+    "bn": "নাজিয়াইং মসজিদ"
+   },
+   "place": {
+    "en": "Yunnan",
+    "bn": "ইউনান"
+   },
+   "credit": {
+    "author": "Kcx36",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%BA%B3%E5%AE%B6%E8%90%A5%E6%B8%85%E7%9C%9F%E5%AF%BA_2025-08-11_01.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

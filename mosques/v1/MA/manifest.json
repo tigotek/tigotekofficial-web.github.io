@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "MA",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "hassan-ii-mosque",
+   "file": "1.webp",
+   "name": {
+    "en": "Hassan II Mosque",
+    "bn": "দ্বিতীয় হাসান মসজিদ"
+   },
+   "place": {
+    "en": "Casablanca",
+    "bn": "কাসাব্লাঙ্কা"
+   },
+   "credit": {
+    "author": "Milamber's portfolio",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "koutoubia-mosque",
+   "file": "2.webp",
+   "name": {
+    "en": "Koutoubia Mosque",
+    "bn": "কুতুবিয়া মসজিদ"
+   },
+   "place": {
+    "en": "Marrakesh",
+    "bn": "মারাকেশ"
+   },
+   "credit": {
+    "author": "Riad Salih",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9coration_de_la_fa%C3%A7ade_sup%C3%A9rieure_du_minaret_de_la_Mosqu%C3%A9e_de_Mansourah,_Tlemcen.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "kasbah-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Kasbah Mosque",
+    "bn": "কাসবাহ মসজিদ"
+   },
+   "place": {
+    "en": "Marrakesh",
+    "bn": "মারাকেশ"
+   },
+   "credit": {
+    "author": "C messier",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kasbah_Mosque_1033.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "tinmel-mosque",
+   "file": "4.webp",
+   "name": {
+    "en": "Tinmel Mosque",
+    "bn": "তিনমাল মসজিদ"
+   },
+   "place": {
+    "en": "Tinmel",
+    "bn": "তিনমাল"
+   },
+   "credit": {
+    "author": "Alexander Leisser",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tin_Mal_Moschee_05.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "grand-mosque-meknes",
+   "file": "5.webp",
+   "name": {
+    "en": "Grand Mosque of Meknes",
+    "bn": "মেকনেসের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Meknes",
+    "bn": "মেকনেস"
+   },
+   "credit": {
+    "author": "Heraclitus2000",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Grand_Mosque_of_Meknes.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

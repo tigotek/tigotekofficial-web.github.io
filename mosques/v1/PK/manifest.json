@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "PK",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "faisal-mosque",
+   "file": "1.webp",
+   "name": {
+    "en": "Faisal Mosque",
+    "bn": "ফয়সাল মসজিদ"
+   },
+   "place": {
+    "en": "Islamabad",
+    "bn": "ইসলামাবাদ"
+   },
+   "credit": {
+    "author": "Ali Mujtaba",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "badshahi-mosque",
+   "file": "2.webp",
+   "name": {
+    "en": "Badshahi Mosque",
+    "bn": "বাদশাহী মসজিদ"
+   },
+   "place": {
+    "en": "Lahore",
+    "bn": "লাহোর"
+   },
+   "credit": {
+    "author": "Muhammad Ashar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Night_View_of_Badshahi_Mosque_(King%E2%80%99s_Mosque).jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "wazir-khan-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Wazir Khan Mosque",
+    "bn": "ওয়াজির খান মসজিদ"
+   },
+   "place": {
+    "en": "Lahore",
+    "bn": "লাহোর"
+   },
+   "credit": {
+    "author": "Shahbaz Aslam6669",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:16_Wazir_Khan_Mosque.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "shah-jahan-mosque",
+   "file": "4.webp",
+   "name": {
+    "en": "Shah Jahan Mosque",
+    "bn": "শাহজাহান মসজিদ"
+   },
+   "place": {
+    "en": "Thatta",
+    "bn": "থাট্টা"
+   },
+   "credit": {
+    "author": "Hassocks5489",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Shah_Jahan_Mosque,_Oriental_Road,_Maybury,_Woking_(June_2015)_(4).JPG",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "mahabat-khan-mosque",
+   "file": "5.webp",
+   "name": {
+    "en": "Mahabat Khan Mosque",
+    "bn": "মহাবত খান মসজিদ"
+   },
+   "place": {
+    "en": "Peshawar",
+    "bn": "পেশোয়ার"
+   },
+   "credit": {
+    "author": "US Embassy Pakistan",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:MKmosque.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

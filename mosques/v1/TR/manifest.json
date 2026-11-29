@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "TR",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "sultan-ahmed-mosque",
+   "file": "1.webp",
+   "name": {
+    "en": "Sultan Ahmed Mosque",
+    "bn": "সুলতান আহমেদ মসজিদ"
+   },
+   "place": {
+    "en": "Istanbul",
+    "bn": "ইস্তাম্বুল"
+   },
+   "credit": {
+    "author": "Benh LIEU SONG ( Flickr )",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "suleymaniye-mosque",
+   "file": "2.webp",
+   "name": {
+    "en": "Süleymaniye Mosque",
+    "bn": "সুলেমানিয়ে মসজিদ"
+   },
+   "place": {
+    "en": "Istanbul",
+    "bn": "ইস্তাম্বুল"
+   },
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mezquita_de_Solim%C3%A1n,_Estambul,_Turqu%C3%ADa,_2024-09-28,_DD_147-149_HDR.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "ortakoy-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Ortaköy Mosque",
+    "bn": "ওর্তাকয় মসজিদ"
+   },
+   "place": {
+    "en": "Istanbul",
+    "bn": "ইস্তাম্বুল"
+   },
+   "credit": {
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ortak%C3%B6y_Mosque_from_the_Bosporus,_Istanbul,_20260606_1424_1504.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "new-mosque-istanbul",
+   "file": "4.webp",
+   "name": {
+    "en": "New Mosque (Yeni Cami)",
+    "bn": "ইয়েনি জামি (নতুন মসজিদ)"
+   },
+   "place": {
+    "en": "Istanbul",
+    "bn": "ইস্তাম্বুল"
+   },
+   "credit": {
+    "author": "Mstyslav Chernov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Istanbul-_Yeni_Cami_(The_New_Mosque),_Galata_Bridge._Turkey,_Southeastern_Europe.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "green-mosque-bursa",
+   "file": "5.webp",
+   "name": {
+    "en": "Green Mosque",
+    "bn": "সবুজ মসজিদ"
+   },
+   "place": {
+    "en": "Bursa",
+    "bn": "বুরসা"
+   },
+   "credit": {
+    "author": "Yahia.Mokhtar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bursa_Ye%C5%9Fil_Camii_-_Green_Mosque_(35).jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

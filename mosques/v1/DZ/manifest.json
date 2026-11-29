@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "DZ",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "djamaa-el-djazair",
+   "file": "1.webp",
+   "name": {
+    "en": "Djamaa el Djazaïr",
+    "bn": "জামা আল-জাযায়ির"
+   },
+   "place": {
+    "en": "Algiers",
+    "bn": "আলজিয়ার্স"
+   },
+   "credit": {
+    "author": "Rachid Hamatou",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Djama%C3%A2_El_Djaza%C3%AFr_%E2%80%93_The_Great_Mosque_of_Algiers_11.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "emir-abdelkader-mosque",
+   "file": "2.webp",
+   "name": {
+    "en": "Emir Abdelkader Mosque",
+    "bn": "আমির আবদুল কাদের মসজিদ"
+   },
+   "place": {
+    "en": "Constantine",
+    "bn": "কনস্টান্টাইন"
+   },
+   "credit": {
+    "author": "Bernard Gagnon",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Emir_Abdelkader_Mosque_01.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "ketchaoua-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Ketchaoua Mosque",
+    "bn": "কেচাওয়া মসজিদ"
+   },
+   "place": {
+    "en": "Algiers",
+    "bn": "আলজিয়ার্স"
+   },
+   "credit": {
+    "author": "Credits to Reda Kerbush / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ketchaoua_Mosque_3,_Algiers,_Algeria.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "great-mosque-tlemcen",
+   "file": "4.webp",
+   "name": {
+    "en": "Great Mosque of Tlemcen",
+    "bn": "তিলিমসানের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Tlemcen",
+    "bn": "তিলিমসান"
+   },
+   "credit": {
+    "author": "BRAHIM DJELLOUL Mustapha",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grande_mosqu%C3%A9e_et_d%C3%A9pendance_Minaret_de_la_Mosqu%C3%A9e_003.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "great-mosque-algiers",
+   "file": "5.webp",
+   "name": {
+    "en": "Great Mosque of Algiers",
+    "bn": "আলজিয়ার্সের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Algiers",
+    "bn": "আলজিয়ার্স"
+   },
+   "credit": {
+    "author": "Benzita Abdelhadi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Djama%C3%A2_el_Kebir.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

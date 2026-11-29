@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "UZ",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "bibi-khanym-mosque",
+   "file": "1.webp",
+   "name": {
+    "en": "Bibi-Khanym Mosque",
+    "bn": "বিবি খানম মসজিদ"
+   },
+   "place": {
+    "en": "Samarkand",
+    "bn": "সমরকন্দ"
+   },
+   "credit": {
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Southern_dome_of_Bibi-Khanym_Mosque,_Samarkand,_Uzbekistan_(2025).jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "kalyan-mosque",
+   "file": "2.webp",
+   "name": {
+    "en": "Kalyan Mosque",
+    "bn": "কালিয়ান মসজিদ"
+   },
+   "place": {
+    "en": "Bukhara",
+    "bn": "বুখারা"
+   },
+   "credit": {
+    "author": "Nassima Chahboun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Poi_Kalan_complex_04.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "bolo-haouz-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Bolo Haouz Mosque",
+    "bn": "বোলো হাউজ মসজিদ"
+   },
+   "place": {
+    "en": "Bukhara",
+    "bn": "বুখারা"
+   },
+   "credit": {
+    "author": "NatalieChunina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bolohovuz_masjidga_kirish_portalining_tomi.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "tilya-kori-madrasa",
+   "file": "4.webp",
+   "name": {
+    "en": "Tilya-Kori Madrasa",
+    "bn": "তিল্লা-কারি মাদ্রাসা"
+   },
+   "place": {
+    "en": "Samarkand",
+    "bn": "সমরকন্দ"
+   },
+   "credit": {
+    "author": "Екатерина Борисова",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4._%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D0%B0%D0%BD,%D0%A2%D0%B8%D0%BB%D0%BB%D1%8F_%D0%9A%D0%BE%D1%80%D0%B8.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "hazrati-imam",
+   "file": "5.webp",
+   "name": {
+    "en": "Hazrati Imam Complex",
+    "bn": "হাজরতি ইমাম কমপ্লেক্স"
+   },
+   "place": {
+    "en": "Tashkent",
+    "bn": "তাশখন্দ"
+   },
+   "credit": {
+    "author": "Thomas Taylor Hammond (1920-1993)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HammondTashkentArchitecture.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

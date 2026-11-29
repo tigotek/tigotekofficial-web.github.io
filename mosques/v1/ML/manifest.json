@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "country": "ML",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "great-mosque-djenne",
+   "file": "1.webp",
+   "name": {
+    "en": "Great Mosque of Djenné",
+    "bn": "জেনের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Djenné",
+    "bn": "জেনে"
+   },
+   "credit": {
+    "author": "Fred van der Kraaij",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_F._van_der_Kraaij_Collection_-_04_-_013_-_Le_fa%C3%A7ade_de_la_Grande_Mosqu%C3%A9e_-_Djenn%C3%A9,_Mali_-_1972.tif",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "djinguereber-mosque",
+   "file": "2.webp",
+   "name": {
+    "en": "Djinguereber Mosque",
+    "bn": "জিংগারেবার মসজিদ"
+   },
+   "place": {
+    "en": "Timbuktu",
+    "bn": "টিম্বাক্টু"
+   },
+   "credit": {
+    "author": "Ousmane Garba Kounta",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_plus_grande_Mosqu%C3%A9e_de_la_ville_de_Tombouctou.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "sankore-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Sankoré Mosque",
+    "bn": "সানকোরে মসজিদ"
+   },
+   "place": {
+    "en": "Timbuktu",
+    "bn": "টিম্বাক্টু"
+   },
+   "credit": {
+    "author": "Ousmane Garba Kounta",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_Sankor%C3%A9.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "sidi-yahya-mosque",
+   "file": "4.webp",
+   "name": {
+    "en": "Sidi Yahya Mosque",
+    "bn": "সিদি ইয়াহিয়া মসজিদ"
+   },
+   "place": {
+    "en": "Timbuktu",
+    "bn": "টিম্বাক্টু"
+   },
+   "credit": {
+    "author": "Angeline A. van Achterberg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_van_Achterberg_Collection_-_05_-_37_-_La_mosqu%C3%A9e_de_Sidi_Yahya_-_Tombouctou,_Mali_-_Novembre-d%C3%A9cembre_1993.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}

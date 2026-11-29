@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "country": "MY",
+ "updated": "2026-11-30",
+ "mosques": [
+  {
+   "id": "putra-mosque",
+   "file": "1.webp",
+   "name": {
+    "en": "Putra Mosque",
+    "bn": "পুত্রা মসজিদ"
+   },
+   "place": {
+    "en": "Putrajaya",
+    "bn": "পুত্রাজায়া"
+   },
+   "credit": {
+    "author": "Azuladnan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Putra_Mosque_being_reflected_in_the_lake_(crop).jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "masjid-negara",
+   "file": "2.webp",
+   "name": {
+    "en": "National Mosque of Malaysia",
+    "bn": "মালয়েশিয়ার জাতীয় মসজিদ"
+   },
+   "place": {
+    "en": "Kuala Lumpur",
+    "bn": "কুয়ালালামপুর"
+   },
+   "credit": {
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Stadium-Negara-00.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "sultan-salahuddin-mosque",
+   "file": "3.webp",
+   "name": {
+    "en": "Sultan Salahuddin Abdul Aziz Mosque",
+    "bn": "সুলতান সালাহউদ্দিন আবদুল আজিজ মসজিদ"
+   },
+   "place": {
+    "en": "Shah Alam",
+    "bn": "শাহ আলম"
+   },
+   "credit": {
+    "author": "Aimanabdulharis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SultanSalahuddinMosque1.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "ubudiah-mosque",
+   "file": "4.webp",
+   "name": {
+    "en": "Ubudiah Mosque",
+    "bn": "উবুদিয়া মসজিদ"
+   },
+   "place": {
+    "en": "Kuala Kangsar",
+    "bn": "কুয়ালা কাংসার"
+   },
+   "credit": {
+    "author": "Miss Prema Darshini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ubudiah_Mosque.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "crystal-mosque",
+   "file": "5.webp",
+   "name": {
+    "en": "Crystal Mosque",
+    "bn": "ক্রিস্টাল মসজিদ"
+   },
+   "place": {
+    "en": "Kuala Terengganu",
+    "bn": "কুয়ালা তেরেঙ্গানু"
+   },
+   "credit": {
+    "author": "Anasaiman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Kristal-1.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  }
+ ]
+}
