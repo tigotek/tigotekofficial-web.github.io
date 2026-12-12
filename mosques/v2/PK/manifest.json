@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "PK",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "mahabat-khan-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Mahabat Khan Mosque",
+    "bn": "মহাবত খান মসজিদ"
+   },
+   "place": {
+    "en": "Peshawar",
+    "bn": "পেশোয়ার"
+   },
+   "credit": {
+    "author": "US Embassy Pakistan",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:MKmosque.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "wazir-khan-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Wazir Khan Mosque",
+    "bn": "ওয়াজির খান মসজিদ"
+   },
+   "place": {
+    "en": "Lahore",
+    "bn": "লাহোর"
+   },
+   "credit": {
+    "author": "Asmar Hussain110",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Wazir_Khan_lahore.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "shah-jahan-mosque",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Shah Jahan Mosque",
+    "bn": "শাহজাহান মসজিদ"
+   },
+   "place": {
+    "en": "Thatta",
+    "bn": "থাট্টা"
+   },
+   "credit": {
+    "author": "Naseerullah0862",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shah_Jahan_Mosque_Thatta_Sindh_Pakistan_6.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "faisal-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Faisal Mosque",
+    "bn": "ফয়সাল মসজিদ"
+   },
+   "place": {
+    "en": "Islamabad",
+    "bn": "ইসলামাবাদ"
+   },
+   "credit": {
+    "author": "Ali Mujtaba",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2021_FAISAL_MOSQUE_4.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "badshahi-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Badshahi Mosque",
+    "bn": "বাদশাহী মসজিদ"
+   },
+   "place": {
+    "en": "Lahore",
+    "bn": "লাহোর"
+   },
+   "credit": {
+    "author": "Muhammad Ashar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Night_View_of_Badshahi_Mosque_(King%E2%80%99s_Mosque).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

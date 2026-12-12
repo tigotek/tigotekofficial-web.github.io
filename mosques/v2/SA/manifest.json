@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "SA",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "masjid-al-qiblatayn",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Masjid al-Qiblatayn",
+    "bn": "মসজিদ আল-কিবলাতাইন"
+   },
+   "place": {
+    "en": "Madinah",
+    "bn": "মদিনা"
+   },
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mezquita_de_al-Qiblatayn,_Medina,_Arabia_Saudita,_2025-05-22,_DD_09.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "masjid-al-haram",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Masjid al-Haram",
+    "bn": "মসজিদ আল-হারাম"
+   },
+   "place": {
+    "en": "Makkah",
+    "bn": "মক্কা"
+   },
+   "credit": {
+    "author": "Adli Wahid, edited by Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Kaaba_during_Hajj_-_edited.jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "masjid-an-nabawi",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Masjid an-Nabawi",
+    "bn": "মসজিদে নববী"
+   },
+   "place": {
+    "en": "Madinah",
+    "bn": "মদিনা"
+   },
+   "credit": {
+    "author": "Bluemangoa2z at Malayalam Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Madeena_masjid_nabavi_12122008230.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "al-rahmah-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Al-Rahmah Mosque",
+    "bn": "আর-রহমাহ মসজিদ"
+   },
+   "place": {
+    "en": "Jeddah",
+    "bn": "জেদ্দা"
+   },
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mezquita_Al-Rahmah,_Yeda,_Arabia_Saudita,_2025-05-19,_DD_02.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "quba-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Quba Mosque",
+    "bn": "মসজিদে কুবা"
+   },
+   "place": {
+    "en": "Madinah",
+    "bn": "মদিনা"
+   },
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mezquita_de_Quba,_Medina,_Arabia_Saudita,_2025-05-22,_DD_16-18_HDR.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

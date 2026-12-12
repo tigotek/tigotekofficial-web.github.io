@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "NG",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "lagos-central-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Lagos Central Mosque",
+    "bn": "লাগোস কেন্দ্রীয় মসজিদ"
+   },
+   "place": {
+    "en": "Lagos",
+    "bn": "লাগোস"
+   },
+   "credit": {
+    "author": "Beendy234",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lagos_Central_Mosque,_the_home_of_Chief_Imam.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-kano",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Great Mosque of Kano",
+    "bn": "কানোর বড় মসজিদ"
+   },
+   "place": {
+    "en": "Kano",
+    "bn": "কানো"
+   },
+   "credit": {
+    "author": "Usmanmaifada",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Kano_Central_Mosque.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "sultan-bello-mosque",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Sultan Bello Mosque",
+    "bn": "সুলতান বেলো মসজিদ"
+   },
+   "place": {
+    "en": "Kaduna",
+    "bn": "কাদুনা"
+   },
+   "credit": {
+    "author": "Anasskoko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sultan_bello_mosque_06.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "abuja-national-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Abuja National Mosque",
+    "bn": "আবুজা জাতীয় মসজিদ"
+   },
+   "place": {
+    "en": "Abuja",
+    "bn": "আবুজা"
+   },
+   "credit": {
+    "author": "Mark Fischer",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abuja_National_Mosque.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "abuja-national-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Abuja National Mosque",
+    "bn": "আবুজা জাতীয় মসজিদ"
+   },
+   "place": {
+    "en": "Abuja",
+    "bn": "আবুজা"
+   },
+   "credit": {
+    "author": "Mark Fischer",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abuja_National_Mosque.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

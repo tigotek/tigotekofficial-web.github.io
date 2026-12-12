@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "YE",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "al-muhdhar-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Al-Muhdhar Mosque",
+    "bn": "আল-মুহদার মসজিদ"
+   },
+   "place": {
+    "en": "Tarim",
+    "bn": "তারিম"
+   },
+   "credit": {
+    "author": "Ljuba brank",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:13_Tarim_(13).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "queen-arwa-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Queen Arwa Mosque",
+    "bn": "রানি আরওয়া মসজিদ"
+   },
+   "place": {
+    "en": "Jibla",
+    "bn": "জিবলা"
+   },
+   "credit": {
+    "author": "Mr.FarFar",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9_%D8%A3%D8%B1%D9%88%D9%89_%D8%A8%D9%86%D8%AA_%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B5%D9%84%D9%8A%D8%AD%D9%8A.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "al-bakiriyya-mosque",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Al-Bakiriyya Mosque",
+    "bn": "আল-বাকিরিয়া মসজিদ"
+   },
+   "place": {
+    "en": "Sana'a",
+    "bn": "সানা"
+   },
+   "credit": {
+    "author": "Dan from Brussels, Europe",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Al-Bakirya_Mosque,_Sana%27a_(2286904368).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-sanaa",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Great Mosque of Sana'a",
+    "bn": "সানার বড় মসজিদ"
+   },
+   "place": {
+    "en": "Sana'a",
+    "bn": "সানা"
+   },
+   "credit": {
+    "author": "Angela Schoettler († 2023)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yemen-2005-IMG_20181115_0014b2.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "al-muhdhar-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Al-Muhdhar Mosque",
+    "bn": "আল-মুহদার মসজিদ"
+   },
+   "place": {
+    "en": "Tarim",
+    "bn": "তারিম"
+   },
+   "credit": {
+    "author": "Ljuba brank",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:13_Tarim_(13).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

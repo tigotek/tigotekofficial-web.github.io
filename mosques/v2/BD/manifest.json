@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "BD",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "star-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Star Mosque",
+    "bn": "তারা মসজিদ"
+   },
+   "place": {
+    "en": "Dhaka",
+    "bn": "ঢাকা"
+   },
+   "credit": {
+    "author": "Wasiul Bahar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Star_Mosque,_puran_dhaka_4.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "baitul-aman-guthia",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Baitul Aman Mosque, Guthia",
+    "bn": "বাইতুল আমান জামে মসজিদ, গুঠিয়া"
+   },
+   "place": {
+    "en": "Barishal",
+    "bn": "বরিশাল"
+   },
+   "credit": {
+    "author": "Shahrina Rahman Alana",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baitul_Aman_Jaame_Masjid,_Barishal-4.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "sixty-dome-mosque",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Sixty Dome Mosque",
+    "bn": "ষাট গম্বুজ মসজিদ"
+   },
+   "place": {
+    "en": "Bagerhat",
+    "bn": "বাগেরহাট"
+   },
+   "credit": {
+    "author": "মোয়ায মাহমুদ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sixty_Dome_Mosque,Bagerhat.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "khan-mohammad-mridha",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Khan Mohammad Mridha Mosque",
+    "bn": "খান মোহাম্মদ মৃধা মসজিদ"
+   },
+   "place": {
+    "en": "Dhaka",
+    "bn": "ঢাকা"
+   },
+   "credit": {
+    "author": "SabbirAbeir (md sabbir)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Khan_Mohammad_Mridha_Mosque-11.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "baitul-mukarram",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Baitul Mukarram National Mosque",
+    "bn": "বায়তুল মোকাররম জাতীয় মসজিদ"
+   },
+   "place": {
+    "en": "Dhaka",
+    "bn": "ঢাকা"
+   },
+   "credit": {
+    "author": "CAPTAIN RAJU",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baitul_Mukarram_National_Mosque_in_2022.12.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

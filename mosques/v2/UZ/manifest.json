@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "UZ",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "bolo-haouz-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Bolo Haouz Mosque",
+    "bn": "বোলো হাউজ মসজিদ"
+   },
+   "place": {
+    "en": "Bukhara",
+    "bn": "বুখারা"
+   },
+   "credit": {
+    "author": "Ymblanter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bukhara_Bolo_Haouz_mosque_with_the_basin.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "hazrati-imam",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Hazrati Imam Complex",
+    "bn": "হাজরতি ইমাম কমপ্লেক্স"
+   },
+   "place": {
+    "en": "Tashkent",
+    "bn": "তাশখন্দ"
+   },
+   "credit": {
+    "author": "Bgag",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Hazrati_Imam_Mosque_01.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "kalyan-mosque",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Kalyan Mosque",
+    "bn": "কালিয়ান মসজিদ"
+   },
+   "place": {
+    "en": "Bukhara",
+    "bn": "বুখারা"
+   },
+   "credit": {
+    "author": "Bernard Gagnon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalan_Mosque_01.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "bibi-khanym-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Bibi-Khanym Mosque",
+    "bn": "বিবি খানম মসজিদ"
+   },
+   "place": {
+    "en": "Samarkand",
+    "bn": "সমরকন্দ"
+   },
+   "credit": {
+    "author": "Arian Zwegers",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samarkand,_Bibi-Khanym_Mosque_(6238617046).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "tilya-kori-madrasa",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Tilya-Kori Madrasa",
+    "bn": "তিল্লা-কারি মাদ্রাসা"
+   },
+   "place": {
+    "en": "Samarkand",
+    "bn": "সমরকন্দ"
+   },
+   "credit": {
+    "author": "Bernard Gagnon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Tilya-Kori_Madrasa_01.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

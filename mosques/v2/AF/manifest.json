@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "AF",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "shah-do-shamshira",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Shah-Do Shamshira Mosque",
+    "bn": "শাহ-দো শামশিরা মসজিদ"
+   },
+   "place": {
+    "en": "Kabul",
+    "bn": "কাবুল"
+   },
+   "credit": {
+    "author": "AhmadElhan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shah_do_shamsheera.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "blue-mosque-mazar",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Blue Mosque",
+    "bn": "নীল মসজিদ"
+   },
+   "place": {
+    "en": "Mazar-i-Sharif",
+    "bn": "মাজার-ই-শরিফ"
+   },
+   "credit": {
+    "author": "AhmadElhan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rowza_Shrine_Hazrat_Ali_Mazar-e_Sharif_Afghanistan..._south_side.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-herat",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Great Mosque of Herat",
+    "bn": "হেরাতের জামে মসজিদ"
+   },
+   "place": {
+    "en": "Herat",
+    "bn": "হেরাত"
+   },
+   "credit": {
+    "author": "Yves Picq http://veton.picq.fr",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Herat_7452a.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "abdul-rahman-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Abdul Rahman Mosque",
+    "bn": "আবদুর রহমান মসজিদ"
+   },
+   "place": {
+    "en": "Kabul",
+    "bn": "কাবুল"
+   },
+   "credit": {
+    "author": "Daniel Wilkinson, employee of U.S. Department of State",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Abdul_Rahman_Mosque_in_March_2010.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "blue-mosque-mazar",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Blue Mosque",
+    "bn": "নীল মসজিদ"
+   },
+   "place": {
+    "en": "Mazar-i-Sharif",
+    "bn": "মাজার-ই-শরিফ"
+   },
+   "credit": {
+    "author": "AhmadElhan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rowza_Shrine_Hazrat_Ali_Mazar-e_Sharif_Afghanistan..._south_side.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

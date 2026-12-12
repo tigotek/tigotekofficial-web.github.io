@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "IN",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "sidi-saiyyed-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Sidi Saiyyed Mosque",
+    "bn": "সিদি সৈয়দ মসজিদ"
+   },
+   "place": {
+    "en": "Ahmedabad",
+    "bn": "আহমেদাবাদ"
+   },
+   "credit": {
+    "author": "Snehrashmi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_Sidi_Saiyyed_Mosque,_Ahmedabad.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "jama-masjid-fatehpur-sikri",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Jama Masjid",
+    "bn": "জামে মসজিদ"
+   },
+   "place": {
+    "en": "Fatehpur Sikri",
+    "bn": "ফতেহপুর সিক্রি"
+   },
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jama_Masjid-Sikri-Fatehpur_Sikri-India0008.JPG",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "makkah-masjid",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Makkah Masjid",
+    "bn": "মক্কা মসজিদ"
+   },
+   "place": {
+    "en": "Hyderabad",
+    "bn": "হায়দরাবাদ"
+   },
+   "credit": {
+    "author": "Suraj Garg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mecca_Masjid_Hyderabad.JPG",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "jama-masjid-delhi",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Jama Masjid",
+    "bn": "জামে মসজিদ"
+   },
+   "place": {
+    "en": "Delhi",
+    "bn": "দিল্লি"
+   },
+   "credit": {
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20191203_Wielki_Meczet_w_Delhi_0700_6459_DxO.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "taj-ul-masajid",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Taj-ul-Masajid",
+    "bn": "তাজ-উল-মাসাজিদ"
+   },
+   "place": {
+    "en": "Bhopal",
+    "bn": "ভোপাল"
+   },
+   "credit": {
+    "author": "Yann ( talk )",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taj-ul-Masjid,_Bhopal,_India.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

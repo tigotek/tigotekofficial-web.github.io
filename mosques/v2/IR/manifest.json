@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "IR",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "nasir-al-mulk-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Nasir al-Mulk Mosque",
+    "bn": "নাসির আল-মুলক মসজিদ"
+   },
+   "place": {
+    "en": "Shiraz",
+    "bn": "শিরাজ"
+   },
+   "credit": {
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nasir_ol_Molk_Mosque,_Shiraz_01.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "vakil-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Vakil Mosque",
+    "bn": "ভাকিল মসজিদ"
+   },
+   "place": {
+    "en": "Shiraz",
+    "bn": "শিরাজ"
+   },
+   "credit": {
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vakil_Mosque_02.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "jameh-mosque-isfahan",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Jameh Mosque of Isfahan",
+    "bn": "ইসফাহানের জামে মসজিদ"
+   },
+   "place": {
+    "en": "Isfahan",
+    "bn": "ইসফাহান"
+   },
+   "credit": {
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jameh_Mosque_of_Isfahan_-_Southern_Iwan.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "sheikh-lotfollah-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Sheikh Lotfollah Mosque",
+    "bn": "শেখ লুৎফুল্লাহ মসজিদ"
+   },
+   "place": {
+    "en": "Isfahan",
+    "bn": "ইসফাহান"
+   },
+   "credit": {
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheikh_Lotfollah_Mosque,_Isfahan_02_cropped.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "jameh-mosque-yazd",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Jameh Mosque of Yazd",
+    "bn": "ইয়াজদের জামে মসজিদ"
+   },
+   "place": {
+    "en": "Yazd",
+    "bn": "ইয়াজদ"
+   },
+   "credit": {
+    "author": "Dardodel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jameh_Mosque_of_Yazd_Iran.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

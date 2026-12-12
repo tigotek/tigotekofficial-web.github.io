@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "MA",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "grand-mosque-meknes",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Grand Mosque of Meknes",
+    "bn": "মেকনেসের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Meknes",
+    "bn": "মেকনেস"
+   },
+   "credit": {
+    "author": "Heraclitus2000",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Grand_Mosque_of_Meknes.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "kasbah-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Kasbah Mosque",
+    "bn": "কাসবাহ মসজিদ"
+   },
+   "place": {
+    "en": "Marrakesh",
+    "bn": "মারাকেশ"
+   },
+   "credit": {
+    "author": "C messier",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kasbah_Mosque_1033.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "koutoubia-mosque",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Koutoubia Mosque",
+    "bn": "কুতুবিয়া মসজিদ"
+   },
+   "place": {
+    "en": "Marrakesh",
+    "bn": "মারাকেশ"
+   },
+   "credit": {
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kutubiyya_Mosque,_Marrakesh,_Morocco,_20250124_1834_7027.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "tinmel-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Tinmel Mosque",
+    "bn": "তিনমাল মসজিদ"
+   },
+   "place": {
+    "en": "Tinmel",
+    "bn": "তিনমাল"
+   },
+   "credit": {
+    "author": "Zoubeir2008",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Tinmel_mosque.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "hassan-ii-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Hassan II Mosque",
+    "bn": "দ্বিতীয় হাসান মসজিদ"
+   },
+   "place": {
+    "en": "Casablanca",
+    "bn": "কাসাব্লাঙ্কা"
+   },
+   "credit": {
+    "author": "Milamber's portfolio",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

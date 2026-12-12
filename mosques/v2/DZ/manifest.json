@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "DZ",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "great-mosque-algiers",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Great Mosque of Algiers",
+    "bn": "আলজিয়ার্সের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Algiers",
+    "bn": "আলজিয়ার্স"
+   },
+   "credit": {
+    "author": "Benzita Abdelhadi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Djama%C3%A2_el_Kebir.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-algiers",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Great Mosque of Algiers",
+    "bn": "আলজিয়ার্সের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Algiers",
+    "bn": "আলজিয়ার্স"
+   },
+   "credit": {
+    "author": "Benzita Abdelhadi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Djama%C3%A2_el_Kebir.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-tlemcen",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Great Mosque of Tlemcen",
+    "bn": "তিলিমসানের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Tlemcen",
+    "bn": "তিলিমসান"
+   },
+   "credit": {
+    "author": "BRAHIM DJELLOUL Mustapha",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grande_mosqu%C3%A9e_et_d%C3%A9pendance_Minaret_de_la_Mosqu%C3%A9e_003.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "djamaa-el-djazair",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Djamaa el Djazaïr",
+    "bn": "জামা আল-জাযায়ির"
+   },
+   "place": {
+    "en": "Algiers",
+    "bn": "আলজিয়ার্স"
+   },
+   "credit": {
+    "author": "Riad Salih",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Djama%C3%A2_El-Djaza%C3%AFr_-_20240405_212406834.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "djamaa-el-djazair",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Djamaa el Djazaïr",
+    "bn": "জামা আল-জাযায়ির"
+   },
+   "place": {
+    "en": "Algiers",
+    "bn": "আলজিয়ার্স"
+   },
+   "credit": {
+    "author": "Riad Salih",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Djama%C3%A2_El-Djaza%C3%AFr_-_20240405_212406834.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

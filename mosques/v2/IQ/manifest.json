@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "IQ",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "al-kadhimiya-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Al-Kadhimiya Mosque",
+    "bn": "আল-কাজিমিয়া মসজিদ"
+   },
+   "place": {
+    "en": "Baghdad",
+    "bn": "বাগদাদ"
+   },
+   "credit": {
+    "author": "Taisir Mahdi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B9%D8%AA%D8%A8%D8%A9_%D8%A7%D9%84%D9%83%D8%A7%D8%B8%D9%85%D9%8A%D8%A9_(4).jpg",
+    "changes": "Cropped and colour-graded"
+   }
+  },
+  {
+   "id": "imam-ali-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Imam Ali Mosque",
+    "bn": "ইমাম আলী মসজিদ"
+   },
+   "place": {
+    "en": "Najaf",
+    "bn": "নাজাফ"
+   },
+   "credit": {
+    "author": "U.S. Navy photo by Photographer's Mate 1st Class Arlo K. Abrahamson.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Meshed_ali_usnavy_(PD).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "abu-hanifa-mosque",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Abu Hanifa Mosque",
+    "bn": "আবু হানিফা মসজিদ"
+   },
+   "place": {
+    "en": "Baghdad",
+    "bn": "বাগদাদ"
+   },
+   "credit": {
+    "author": "Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%A7%D8%B9%D8%B8%D9%85_%D8%A7%D8%A8%D9%8A_%D8%AD%D9%86%D9%8A%D9%81%D8%A9.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-samarra",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Great Mosque of Samarra",
+    "bn": "সামারার বড় মসজিদ"
+   },
+   "place": {
+    "en": "Samarra",
+    "bn": "সামারা"
+   },
+   "credit": {
+    "author": "Chris Hoare",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Samarra,_Iraq_(25270211056).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "imam-husayn-shrine",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Imam Husayn Shrine",
+    "bn": "ইমাম হুসাইনের মাজার"
+   },
+   "place": {
+    "en": "Karbala",
+    "bn": "কারবালা"
+   },
+   "credit": {
+    "author": "Samerhusseini87",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%AD%D8%B1%D9%85_%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85_%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

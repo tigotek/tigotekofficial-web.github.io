@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "SY",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "tekkiye-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Tekkiye Mosque",
+    "bn": "তাকিয়া সুলাইমানিয়া মসজিদ"
+   },
+   "place": {
+    "en": "Damascus",
+    "bn": "দামেস্ক"
+   },
+   "credit": {
+    "author": "Dosseman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Damascus_Tekkiye_complex_mosque_5313.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "darwish-pasha-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Darwish Pasha Mosque",
+    "bn": "দারবিশ পাশা মসজিদ"
+   },
+   "place": {
+    "en": "Damascus",
+    "bn": "দামেস্ক"
+   },
+   "credit": {
+    "author": "Dosseman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Damascus_Darwish_Pasha_Mosque_exterior_5353.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-aleppo",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Great Mosque of Aleppo",
+    "bn": "আলেপ্পোর বড় মসজিদ"
+   },
+   "place": {
+    "en": "Aleppo",
+    "bn": "আলেপ্পো"
+   },
+   "credit": {
+    "author": "Dosseman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aleppo_Great_Mosque_exterior_8967.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "umayyad-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Umayyad Mosque",
+    "bn": "উমাইয়া মসজিদ"
+   },
+   "place": {
+    "en": "Damascus",
+    "bn": "দামেস্ক"
+   },
+   "credit": {
+    "author": "Dr. Ondřej Havelka (cestovatel)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Umayyad_Mosque_in_Damascus_in_the_early_evening.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "khalid-ibn-al-walid-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Khalid ibn al-Walid Mosque",
+    "bn": "খালিদ ইবনুল ওয়ালিদ মসজিদ"
+   },
+   "place": {
+    "en": "Homs",
+    "bn": "হিমস"
+   },
+   "credit": {
+    "author": "Dosseman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Homs_Khalid_Ibn_al-Walid_Mosque_3074.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

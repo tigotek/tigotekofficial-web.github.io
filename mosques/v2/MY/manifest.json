@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "MY",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "putra-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Putra Mosque",
+    "bn": "পুত্রা মসজিদ"
+   },
+   "place": {
+    "en": "Putrajaya",
+    "bn": "পুত্রাজায়া"
+   },
+   "credit": {
+    "author": "Azuladnan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Putra_Mosque_being_reflected_in_the_lake_(crop).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "sultan-salahuddin-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Sultan Salahuddin Abdul Aziz Mosque",
+    "bn": "সুলতান সালাহউদ্দিন আবদুল আজিজ মসজিদ"
+   },
+   "place": {
+    "en": "Shah Alam",
+    "bn": "শাহ আলম"
+   },
+   "credit": {
+    "author": "Leliqi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sultan_Salahuddin_Abdul_Aziz_Mosque,_Shah_Alam,_2.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "ubudiah-mosque",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Ubudiah Mosque",
+    "bn": "উবুদিয়া মসজিদ"
+   },
+   "place": {
+    "en": "Kuala Kangsar",
+    "bn": "কুয়ালা কাংসার"
+   },
+   "credit": {
+    "author": "Miss Prema Darshini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ubudiah_Mosque_Kuala_Kangsar.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "putra-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Putra Mosque",
+    "bn": "পুত্রা মসজিদ"
+   },
+   "place": {
+    "en": "Putrajaya",
+    "bn": "পুত্রাজায়া"
+   },
+   "credit": {
+    "author": "Azuladnan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Putra_Mosque_being_reflected_in_the_lake_(crop).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "crystal-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Crystal Mosque",
+    "bn": "ক্রিস্টাল মসজিদ"
+   },
+   "place": {
+    "en": "Kuala Terengganu",
+    "bn": "কুয়ালা তেরেঙ্গানু"
+   },
+   "credit": {
+    "author": "The Doctor",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Kristal_2009.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

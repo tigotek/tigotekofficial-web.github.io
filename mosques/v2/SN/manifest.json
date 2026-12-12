@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "SN",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "massalikul-jinaan",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Massalikul Jinaan Mosque",
+    "bn": "মাসালিকুল জিনান মসজিদ"
+   },
+   "place": {
+    "en": "Dakar",
+    "bn": "ডাকার"
+   },
+   "credit": {
+    "author": "Wuzyprod",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_de_Massalikoul_Djinane_01.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "grand-mosque-dakar",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Grand Mosque of Dakar",
+    "bn": "ডাকারের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Dakar",
+    "bn": "ডাকার"
+   },
+   "credit": {
+    "author": "M.GADJ!",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grande_mosqu%C3%A9e_de_Dakar.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-touba",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Great Mosque of Touba",
+    "bn": "তুবার বড় মসজিদ"
+   },
+   "place": {
+    "en": "Touba",
+    "bn": "তুবা"
+   },
+   "credit": {
+    "author": "Issathiome",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Grande_Mosqu%C3%A9e_de_Touba.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "massalikul-jinaan",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Massalikul Jinaan Mosque",
+    "bn": "মাসালিকুল জিনান মসজিদ"
+   },
+   "place": {
+    "en": "Dakar",
+    "bn": "ডাকার"
+   },
+   "credit": {
+    "author": "Wuzyprod",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_de_Massalikoul_Djinane_01.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-touba",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Great Mosque of Touba",
+    "bn": "তুবার বড় মসজিদ"
+   },
+   "place": {
+    "en": "Touba",
+    "bn": "তুবা"
+   },
+   "credit": {
+    "author": "Issathiome",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Grande_Mosqu%C3%A9e_de_Touba.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

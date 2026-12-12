@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "ML",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "sankore-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Sankoré Mosque",
+    "bn": "সানকোরে মসজিদ"
+   },
+   "place": {
+    "en": "Timbuktu",
+    "bn": "টিম্বাক্টু"
+   },
+   "credit": {
+    "author": "Anne and David",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Sankore_Mosque_Timbuktu_02.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "djinguereber-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Djinguereber Mosque",
+    "bn": "জিংগারেবার মসজিদ"
+   },
+   "place": {
+    "en": "Timbuktu",
+    "bn": "টিম্বাক্টু"
+   },
+   "credit": {
+    "author": "Ousmane Garba Kounta",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:La_plus_grande_Mosqu%C3%A9e_de_la_ville_de_Tombouctou.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-djenne",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Great Mosque of Djenné",
+    "bn": "জেনের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Djenné",
+    "bn": "জেনে"
+   },
+   "credit": {
+    "author": "Ruud Zwart",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-djenne",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Great Mosque of Djenné",
+    "bn": "জেনের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Djenné",
+    "bn": "জেনে"
+   },
+   "credit": {
+    "author": "Ruud Zwart",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "sankore-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Sankoré Mosque",
+    "bn": "সানকোরে মসজিদ"
+   },
+   "place": {
+    "en": "Timbuktu",
+    "bn": "টিম্বাক্টু"
+   },
+   "credit": {
+    "author": "Anne and David",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Sankore_Mosque_Timbuktu_02.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

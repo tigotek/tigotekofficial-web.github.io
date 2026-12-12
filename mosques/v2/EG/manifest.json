@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "EG",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "abu-al-abbas-al-mursi",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Abu al-Abbas al-Mursi Mosque",
+    "bn": "আবুল আব্বাস আল-মুরসি মসজিদ"
+   },
+   "place": {
+    "en": "Alexandria",
+    "bn": "আলেকজান্দ্রিয়া"
+   },
+   "credit": {
+    "author": "ASaber91",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abu_el-Abbas_el-Mursi_Mosque,_Alexandria,_Egypt_(24446626448).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "ibn-tulun-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Mosque of Ibn Tulun",
+    "bn": "ইবনে তুলুন মসজিদ"
+   },
+   "place": {
+    "en": "Cairo",
+    "bn": "কায়রো"
+   },
+   "credit": {
+    "author": "Berthold Werner",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_5.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "sultan-hasan-mosque",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Mosque-Madrasa of Sultan Hasan",
+    "bn": "সুলতান হাসান মসজিদ-মাদ্রাসা"
+   },
+   "place": {
+    "en": "Cairo",
+    "bn": "কায়রো"
+   },
+   "credit": {
+    "author": "Berthold Werner",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kairo_Sultan_Hassan_Moschee_BW_1.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "al-rifai-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Al-Rifa'i Mosque",
+    "bn": "আর-রিফাঈ মসজিদ"
+   },
+   "place": {
+    "en": "Cairo",
+    "bn": "কায়রো"
+   },
+   "credit": {
+    "author": "Berthold Werner",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kairo_Rifai_Moschee_BW_1.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "muhammad-ali-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Mosque of Muhammad Ali",
+    "bn": "মুহাম্মদ আলী মসজিদ"
+   },
+   "place": {
+    "en": "Cairo",
+    "bn": "কায়রো"
+   },
+   "credit": {
+    "author": "kallerna",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_Mosque_1.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

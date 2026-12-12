@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "TZ",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "kizimkazi-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Kizimkazi Mosque",
+    "bn": "কিজিমকাজি মসজিদ"
+   },
+   "place": {
+    "en": "Zanzibar",
+    "bn": "জাঞ্জিবার"
+   },
+   "credit": {
+    "author": "Mnazini",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eastern_view_of_historic_Kizimkazi_Mosque,_Kusini_DC,_South_Zanzibar,_Tanzania.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "mohammed-vi-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Mohammed VI Mosque",
+    "bn": "ষষ্ঠ মোহাম্মদ মসজিদ"
+   },
+   "place": {
+    "en": "Dar es Salaam",
+    "bn": "দার এস সালাম"
+   },
+   "credit": {
+    "author": "Mangapwani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_in_Kinondoni.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-kilwa",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Great Mosque of Kilwa",
+    "bn": "কিলওয়ার বড় মসজিদ"
+   },
+   "place": {
+    "en": "Kilwa Kisiwani",
+    "bn": "কিলওয়া কিসিওয়ানি"
+   },
+   "credit": {
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kilwa_Kisiwani,_11th_-_18th_cents_(2)_(28963560112).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "malindi-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Malindi Mosque",
+    "bn": "মালিন্দি মসজিদ"
+   },
+   "place": {
+    "en": "Zanzibar",
+    "bn": "জাঞ্জিবার"
+   },
+   "credit": {
+    "author": "Luganosamwel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bamnara_Mosque_side_view.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "mohammed-vi-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Mohammed VI Mosque",
+    "bn": "ষষ্ঠ মোহাম্মদ মসজিদ"
+   },
+   "place": {
+    "en": "Dar es Salaam",
+    "bn": "দার এস সালাম"
+   },
+   "credit": {
+    "author": "Mangapwani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_in_Kinondoni.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

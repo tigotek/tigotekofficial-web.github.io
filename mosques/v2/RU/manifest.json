@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "RU",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "kul-sharif-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Kul Sharif Mosque",
+    "bn": "কুল শরিফ মসজিদ"
+   },
+   "place": {
+    "en": "Kazan",
+    "bn": "কাজান"
+   },
+   "credit": {
+    "author": "Mike1979 Russia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kazan_Kul_Sharif_Mosque_2024-07-13_1341.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "saint-petersburg-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Saint Petersburg Mosque",
+    "bn": "সেন্ট পিটার্সবার্গ মসজিদ"
+   },
+   "place": {
+    "en": "Saint Petersburg",
+    "bn": "সেন্ট পিটার্সবার্গ"
+   },
+   "credit": {
+    "author": "Florstein ( Telegram: WikiPhoto.Space )",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosque_SPB.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "marjani-mosque",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Marjani Mosque",
+    "bn": "মারজানি মসজিদ"
+   },
+   "place": {
+    "en": "Kazan",
+    "bn": "কাজান"
+   },
+   "credit": {
+    "author": "Vyacheslav Kirillin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marjani_Mosque_(2023-03-20)_04.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "saint-petersburg-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Saint Petersburg Mosque",
+    "bn": "সেন্ট পিটার্সবার্গ মসজিদ"
+   },
+   "place": {
+    "en": "Saint Petersburg",
+    "bn": "সেন্ট পিটার্সবার্গ"
+   },
+   "credit": {
+    "author": "Florstein ( Telegram: WikiPhoto.Space )",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosque_SPB.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "kul-sharif-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Kul Sharif Mosque",
+    "bn": "কুল শরিফ মসজিদ"
+   },
+   "place": {
+    "en": "Kazan",
+    "bn": "কাজান"
+   },
+   "credit": {
+    "author": "Mike1979 Russia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kazan_Kul_Sharif_Mosque_2024-07-13_1341.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

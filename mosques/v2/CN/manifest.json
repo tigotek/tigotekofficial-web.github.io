@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "CN",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "huaisheng-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Huaisheng Mosque",
+    "bn": "হুয়াইশেং মসজিদ"
+   },
+   "place": {
+    "en": "Guangzhou",
+    "bn": "গুয়াংজু"
+   },
+   "credit": {
+    "author": "Wellcome Collection",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Canton,_China;_the_Mahomedan_Mosque._Photograph_by_W.P._Wellcome_V0037374.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "niujie-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Niujie Mosque",
+    "bn": "নিউজিয়ে মসজিদ"
+   },
+   "place": {
+    "en": "Beijing",
+    "bn": "বেইজিং"
+   },
+   "credit": {
+    "author": "User:Vmenkov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Niujie_Mosque_-_CIMG3716.JPG",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-xian",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Great Mosque of Xi'an",
+    "bn": "শিয়ানের বড় মসজিদ"
+   },
+   "place": {
+    "en": "Xi'an",
+    "bn": "শিয়ান"
+   },
+   "credit": {
+    "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xian_Great_Mosque_12_(5459243082).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "najiaying-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Najiaying Mosque",
+    "bn": "নাজিয়াইং মসজিদ"
+   },
+   "place": {
+    "en": "Yunnan",
+    "bn": "ইউনান"
+   },
+   "credit": {
+    "author": "User:Vmenkov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tonghai_County_-_Nagu_Town_-_P1360193.JPG",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "dongguan-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Dongguan Mosque",
+    "bn": "দংগুয়ান মসজিদ"
+   },
+   "place": {
+    "en": "Xining",
+    "bn": "সিনিং"
+   },
+   "credit": {
+    "author": "Michał Beim",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dongguan_Mosque_in_Xining_(2025).jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}

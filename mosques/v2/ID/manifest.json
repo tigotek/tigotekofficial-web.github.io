@@ -1,0 +1,107 @@
+{
+ "schema": 2,
+ "country": "ID",
+ "updated": "2026-12-12",
+ "mosques": [
+  {
+   "id": "istiqlal-mosque",
+   "file": "1.webp",
+   "slot": "fajr",
+   "name": {
+    "en": "Istiqlal Mosque",
+    "bn": "ইস্তিকলাল মসজিদ"
+   },
+   "place": {
+    "en": "Jakarta",
+    "bn": "জাকার্তা"
+   },
+   "credit": {
+    "author": "Arifmuttaqin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Istiqlal_Jadi_Destinasi_Favorit_Ngabuburit_dan_Berbuka_Puasa.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "demak-great-mosque",
+   "file": "2.webp",
+   "slot": "dhuhr",
+   "name": {
+    "en": "Great Mosque of Demak",
+    "bn": "দেমাকের গ্র্যান্ড মসজিদ"
+   },
+   "place": {
+    "en": "Demak",
+    "bn": "দেমাক"
+   },
+   "credit": {
+    "author": "Hastosuprayogo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Agung_Demak.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "great-mosque-central-java",
+   "file": "3.webp",
+   "slot": "asr",
+   "name": {
+    "en": "Great Mosque of Central Java",
+    "bn": "মধ্য জাভার গ্র্যান্ড মসজিদ"
+   },
+   "place": {
+    "en": "Semarang",
+    "bn": "সেমারাং"
+   },
+   "credit": {
+    "author": "Zanaven",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Agung_Semarang.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "al-jabbar-mosque",
+   "file": "4.webp",
+   "slot": "maghrib",
+   "name": {
+    "en": "Al-Jabbar Grand Mosque",
+    "bn": "আল-জব্বার গ্র্যান্ড মসজিদ"
+   },
+   "place": {
+    "en": "Bandung",
+    "bn": "বান্দুং"
+   },
+   "credit": {
+    "author": "Cep Budhi Darma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_Raya_Al_Jabbar_50.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  },
+  {
+   "id": "baiturrahman-mosque",
+   "file": "5.webp",
+   "slot": "isha",
+   "name": {
+    "en": "Baiturrahman Grand Mosque",
+    "bn": "বাইতুর রহমান গ্র্যান্ড মসজিদ"
+   },
+   "place": {
+    "en": "Banda Aceh",
+    "bn": "বান্দা আচেহ"
+   },
+   "credit": {
+    "author": "Dicky Herlambang",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Masjid_raya_baiturahman_aceh.jpg",
+    "changes": "Mosque kept as photographed; surroundings and light re-made with AI (Google Gemini)"
+   }
+  }
+ ]
+}
